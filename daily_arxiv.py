@@ -111,16 +111,13 @@ def get_daily_papers(topic, query=" ", max_results=2):
         sort_by=arxiv.SortCriterion.SubmittedDate
     )
 
-<<<<<<< HEAD
+
     client = arxiv.Client(
         delay_seconds=3.0,  # 每次请求之间间隔 3 秒
         num_retries=5  # 遇到 429 等错误时自动重试
     )
 
     for result in client.results(search_engine):
-=======
-    for result in search_engine.results():
->>>>>>> origin/main
 
         paper_id = result.get_short_id()
         paper_title = result.title
