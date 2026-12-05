@@ -22,6 +22,6 @@ md_readme_path: './README.md'
 
 # keywords to search
 keywords:
-  "Event Camera":
+  "Neuromorphic Navigation":
     filters:
-      - 'ti:"Neuromorphic Navigation" OR abs:"Neuromorphic Navigation"'
+      - 'ti:"Neuromorphic Navigation" OR abs:"Neuromorphic Navigation"
