@@ -11,7 +11,7 @@
 </p>
 
 This repository collects daily updated papers on Neuromorphic Navigation from [arXiv](https://arxiv.org/).
-## Updated on 2026.12.05
+## Updated on 2026.12.06
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -32,7 +32,7 @@ This repository collects daily updated papers on Neuromorphic Navigation from [a
 |**2024-07-01**|**Real-Time Neuromorphic Navigation: Integrating Event-Based Vision and Physics-Driven Planning on a Parrot Bebop2 Quadrotor**|Amogh Joshi et.al.|[2407.00931](http://arxiv.org/abs/2407.00931)|null|
 |**2023-12-31**|**Emulating insect brains for neuromorphic navigation**|Korbinian Schreiber et.al.|[2401.00473](http://arxiv.org/abs/2401.00473)|null|
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/AXYZdong/neuromorphic-navigation-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/AXYZdong/neuromorphic-navigation-arxiv-daily/graphs/contributors
