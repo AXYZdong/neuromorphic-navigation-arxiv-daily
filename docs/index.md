@@ -15,7 +15,7 @@ layout: default
 </p>
 
 This repository collects daily updated papers on Neuromorphic Navigation from [arXiv](https://arxiv.org/).
-## Updated on 2026.12.07
+## Updated on 2026.12.11
 ## Neuromorphic Navigation
 
 | Publish Date | Title | Authors | PDF | Code |
